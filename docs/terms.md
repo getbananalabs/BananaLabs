@@ -50,4 +50,4 @@ These terms are governed by the laws of the Czech Republic.
 
 https://helpdesk.twogether.one/submit
 
-Last updated: 8 October 2026.
+Last updated: 22 December 2026.
