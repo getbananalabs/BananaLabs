@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="How a site travels from Framer to your hosting with BananaMigrator.">
+<title>How a site travels from Framer to your hosting with BananaMigrator.</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#f3f1ea"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="749" rx="28" fill="url(#bg)" stroke="#e4e0d6"/>
+<text x="64" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#16161a">How a site travels</text>
+<text x="68" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#8a8790">Framer</text>
+<text x="464" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#8a8790">BananaMigrator.</text>
+<text x="860" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#8a8790">Your hosting</text>
+<rect x="64" y="144" width="280" height="124" rx="16" fill="#ffffff" stroke="#e4e0d6"/>
+<text x="86" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#16161a">Published site</text>
+<text x="86" y="213" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">the live Framer site</text>
+<rect x="460" y="144" width="280" height="124" rx="16" fill="#ffffff" stroke="#e4e0d6"/>
+<text x="482" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#16161a">Exact copy</text>
+<text x="482" y="213" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#5f5d66">out/&lt;site&gt;/mirror</text>
+<text x="482" y="237" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">pages, public, manifest.json</text>
+<rect x="856" y="144" width="280" height="124" rx="16" fill="#ffffff" stroke="#e4e0d6"/>
+<text x="878" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#16161a">Target site</text>
+<text x="878" y="213" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">your repository and hosting</text>
+<line x1="344" y1="206.0" x2="452" y2="206.0" stroke="#b9b4a8" stroke-width="2"/>
+<path d="M450,200.0 L460,206.0 L450,212.0 Z" fill="#b9b4a8"/>
+<text x="402.0" y="194.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="600" fill="#16161a">mirror</text>
+<line x1="740" y1="206.0" x2="848" y2="206.0" stroke="#b9b4a8" stroke-width="2"/>
+<path d="M846,200.0 L856,206.0 L846,212.0 Z" fill="#b9b4a8"/>
+<text x="798.0" y="194.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="600" fill="#16161a">export</text>
+<rect x="460" y="350" width="280" height="124" rx="16" fill="#07070a" stroke="#07070a" stroke-width="1"/>
+<text x="484" y="390" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f4f4f5">verify</text>
+<text x="484" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#FFE600">13 checks at 3 widths</text>
+<text x="484" y="450" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#b4b4bc">plus form flows, before and after</text>
+<path d="M204.0,268 V398.0 Q204.0,412.0 218.0,412.0 H452" fill="none" stroke="#b9b4a8" stroke-width="2"/>
+<path d="M450,406.0 L460,412.0 L450,418.0 Z" fill="#b9b4a8"/>
+<text x="228.0" y="400.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">original</text>
+<path d="M996.0,268 V398.0 Q996.0,412.0 982.0,412.0 H748" fill="none" stroke="#b9b4a8" stroke-width="2"/>
+<path d="M750,406.0 L740,412.0 L750,418.0 Z" fill="#b9b4a8"/>
+<text x="972.0" y="400.0" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">deployed copy</text>
+<line x1="600.0" y1="268" x2="600.0" y2="340" stroke="#b9b4a8" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+<path d="M594.0,340 L600.0,350 L606.0,340 Z" fill="#b9b4a8"/>
+<text x="616.0" y="314" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="600" fill="#16161a">serve</tspan>  local copy</text>
+<line x1="600.0" y1="474" x2="600.0" y2="498" stroke="#b9b4a8" stroke-width="2"/>
+<path d="M594.0,496 L600.0,506 L606.0,496 Z" fill="#b9b4a8"/>
+<rect x="460.0" y="506" width="280" height="42" rx="21" fill="#FFE600"/>
+<text x="600.0" y="533" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#07070a">PASS, then the DNS cutover</text>
+<rect x="64" y="596" width="280" height="124" rx="16" fill="#ffffff" stroke="#e4e0d6"/>
+<text x="86" y="636" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#16161a">Framer project</text>
+<text x="86" y="665" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">through the Server API,</text>
+<text x="86" y="689" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">with your own key</text>
+<rect x="460" y="596" width="280" height="124" rx="16" fill="#ffffff" stroke="#e4e0d6"/>
+<text x="482" y="636" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#16161a">Project source</text>
+<text x="482" y="665" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#5f5d66">out/&lt;site&gt;/dump</text>
+<text x="482" y="689" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66">code, CMS, styles, node tree</text>
+<line x1="344" y1="658.0" x2="452" y2="658.0" stroke="#b9b4a8" stroke-width="2"/>
+<path d="M450,652.0 L460,658.0 L450,664.0 Z" fill="#b9b4a8"/>
+<text x="402.0" y="646.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="600" fill="#16161a">dump</text>
+<text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#5f5d66"><tspan x="860" y="628" font-weight="700" fill="#16161a">Nothing goes live on its own.</tspan><tspan x="860" y="654">The tool deploys nothing, publishes</tspan><tspan x="860" y="678">nothing and never writes to Framer.</tspan><tspan x="860" y="702">The DNS cutover is yours.</tspan></text>
+</svg>
