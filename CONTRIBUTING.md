@@ -45,4 +45,4 @@ Texts are in American English. Use an en dash or rewrite the sentence instead of
 
 If you use Claude Code, Codex, Copilot or another coding agent, point it at this file and at the plugin's `README.md` and `SKILL.md` before it changes anything, and have it run `claude plugin validate` on what it touched. You are responsible for the change you submit, whoever wrote it.
 
-To have Claude Code move a site for you, you don't need this repository: install BananaMigrator. as described in the [README](README.md#install) and run `/bananamigrator:migrate`.
+To have Claude Code move a site for you, you don't need this repository: install BananaMigrator. as described in the [README](README.md#install), ask for the tool through the [helpdesk](https://helpdesk.twogether.one/submit) and run `/bananamigrator:migrate`.

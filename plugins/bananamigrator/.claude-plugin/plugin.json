@@ -8,8 +8,8 @@
     "name": "Banana Labs",
     "url": "https://github.com/getbananalabs"
   },
-  "homepage": "https://github.com/getbananalabs/BananaMigrator#readme",
-  "repository": "https://github.com/getbananalabs/BananaMigrator",
+  "homepage": "https://github.com/getbananalabs/BananaLabs/tree/main/plugins/bananamigrator#readme",
+  "repository": "https://github.com/getbananalabs/BananaLabs",
   "keywords": [
     "framer",
     "migration",

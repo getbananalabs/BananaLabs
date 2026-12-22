@@ -44,7 +44,7 @@ Install a plugin:
 claude plugin install bananamigrator@bananalabs
 ```
 
-Then open a Claude Code session and run `/bananamigrator:migrate`.
+Then open a Claude Code session and run `/bananamigrator:migrate`. The skill works with the BananaMigrator. command line tool, which Banana Labs provides to customers on request, see [The tool](#the-tool).
 
 ### Updates
 
@@ -77,7 +77,9 @@ The skill `/bananamigrator:migrate` walks a Claude Code session through the whol
 
 `verify` compares the copy with the original twice: on your machine, and again on your hosting before the DNS cutover. A single failed check fails the run. The tool deploys nothing, publishes nothing and never writes to Framer.
 
-The skill drives the BananaMigrator. command line tool. It needs Node 22 or newer, pnpm and Playwright's Chromium, plus a Framer Server API key (paid Framer plans) when you want the project source as well as the copy. The [documentation](docs/bananamigrator.md) covers the setup, every command and the 13 checks.
+### The tool
+
+The skill drives the BananaMigrator. command line tool. The tool is not public: Banana Labs provides it to customers on request, so [ask through the helpdesk](https://helpdesk.twogether.one/submit) to get access. It needs Node 22 or newer, pnpm and Playwright's Chromium, plus a Framer Server API key (paid Framer plans) when you want the project source as well as the copy. The [documentation](docs/bananamigrator.md) covers the setup, every command and the 13 checks.
 
 ## Privacy
 
