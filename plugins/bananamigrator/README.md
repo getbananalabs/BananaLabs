@@ -72,7 +72,8 @@ The [privacy policy](../../docs/privacy.md) and the
 
 ## The tool
 
-The skill drives the BananaMigrator. command line tool, which lives in its own
-repository: https://github.com/getbananalabs/BananaMigrator. It needs Node 22,
+The skill drives the BananaMigrator. command line tool. The tool is not
+public: Banana Labs provides it to customers on request through
+https://helpdesk.twogether.one/submit. It needs Node 22,
 pnpm and Playwright's Chromium, plus a Framer Server API key for the project
 (paid Framer plan) when you want the project source as well as the copy.

@@ -41,11 +41,9 @@ claude plugin marketplace add getbananalabs/BananaLabs
 claude plugin install bananamigrator@bananalabs
 ```
 
-The tool:
-
-```bash
-git clone https://github.com/getbananalabs/BananaMigrator.git
-```
+The tool is not public. Banana Labs provides it to customers on request:
+ask through https://helpdesk.twogether.one/submit. In the copy you receive, install the
+dependencies and Chromium:
 
 ```bash
 cd BananaMigrator && pnpm install && pnpm exec playwright install chromium
