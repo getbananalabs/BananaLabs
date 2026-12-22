@@ -5,9 +5,10 @@ plugin published by Banana Labs ("we").
 
 ## Licence
 
-The tool and the plugin are open source under the MIT licence. You may use,
-copy, modify and distribute them under the conditions of that licence, which
-is included with the software.
+The plugin in this repository is open source under the MIT licence. You may
+use, copy, modify and distribute it under the conditions of that licence,
+which is included with the plugin. The BananaMigrator. command line tool is
+not open source: Banana Labs provides it to customers on request.
 
 ## No warranty
 
@@ -32,7 +33,8 @@ responsible for your website, your deployment and the decision to switch DNS.
 We may change the tool, the plugin and these terms at any time. New versions
 reach you through the marketplace or the directory you installed from; you're
 free to stay on the version you have. We may stop publishing the plugin or
-the tool; the MIT licence on what you already have doesn't expire.
+providing the tool; the MIT licence on the plugin you already have doesn't
+expire.
 
 ## Liability
 
