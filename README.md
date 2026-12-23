@@ -104,4 +104,4 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-© 2026 🍌 [Banana Labs](https://bananalabs.twogether.one), a [Twogether.One](https://www.twogether.one) company.
+© 2026 🍌 [Banana Labs](https://bananalabs.twogether.one).
